@@ -1,5 +1,17 @@
 # NyaTerm fork notes
 
+## Upstream synchronization (2026-12-20, sspi-rs)
+
+Rebased the nyaterm patches onto Devolutions/sspi-rs@9cb5b4fd1952d7072d76ece4fa0ecdbeaf07e924.
+The previous tip 805b48a3bbdf093856f528341e2f08462a9d383b is preserved at backup/nyaterm-20261220-805b48a3.
+
+Use stable Picky 7.0.1 in SSPI 0.24, WinSCard and FFI with matching ASN.1
+types and the upstream 0.13 Kerberos line. Upstream handles stable RSA.
+
+Linux x86_64, Rust 1.99.1. SSPI and WinSCard library tests passed (696
+and 54 respectively) with scard and network_client. Library Clippy and
+workspace formatting passed with warnings. No live KDC or reader tested.
+
 ## Upstream synchronization (2026-11-25)
 
 - Upstream base: `2cecf7f2da2e6a18cb4c38fe2cba18f7b9eb3dc2` (Devolutions/sspi-rs, master).

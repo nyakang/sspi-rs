@@ -250,7 +250,7 @@ opt-level = 3
 opt-level = 3
 
 [patch.crates-io]
-picky = { version = "=7.0.1", git = "https://github.com/nyakang/picky-rs", rev = "1977c9f86465e63966b69e4e6368064a33d32c8f" }
-picky-asn1 = { git = "https://github.com/nyakang/picky-rs", rev = "1977c9f86465e63966b69e4e6368064a33d32c8f" }
-picky-asn1-der = { git = "https://github.com/nyakang/picky-rs", rev = "1977c9f86465e63966b69e4e6368064a33d32c8f" }
-picky-asn1-x509 = { git = "https://github.com/nyakang/picky-rs", rev = "1977c9f86465e63966b69e4e6368064a33d32c8f" }
+picky = { version = "=7.0.1", git = "https://github.com/nyakang/picky-rs", rev = "ded0c69de866e0274c16504080c59deb5820331b" }
+picky-asn1 = { git = "https://github.com/nyakang/picky-rs", rev = "ded0c69de866e0274c16504080c59deb5820331b" }
+picky-asn1-der = { git = "https://github.com/nyakang/picky-rs", rev = "ded0c69de866e0274c16504080c59deb5820331b" }
+picky-asn1-x509 = { git = "https://github.com/nyakang/picky-rs", rev = "ded0c69de866e0274c16504080c59deb5820331b" }
