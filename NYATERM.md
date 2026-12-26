@@ -142,3 +142,12 @@ Validation is on Windows; native macOS/Linux checks are delegated to the
 branch workflow. Interactive GUI/file-drop and real-server authentication
 checks were not performed by this update. Their outcomes must not be inferred
 from scripted peers or compile checks.
+
+## 2026-12-26 upstream synchronization
+
+Branch  follows upstream .
+Previous head  is retained at .
+
+Include upstream FFI and DPAPI updates while retaining the matching Picky 7.0.1 dependencies.
+
+Validation on Linux x86_64 with Rust 1.100.1. SSPI and WinSCard library tests with scard and network_client (756 passed), FFI library tests (154 passed), library Clippy and workspace formatting passed.
