@@ -145,8 +145,8 @@ from scripted peers or compile checks.
 
 ## 2026-12-26 upstream synchronization
 
-Branch  follows upstream .
-Previous head  is retained at .
+Branch nyaterm follows upstream 77d42adb829cef72181215d8b7ea013182dabecc.
+Previous head 5529a05500f9aff7bedc2f7b2372f092a9ff0c8d is retained at backup/nyaterm-sync-20261226-5529a05500f9.
 
 Include upstream FFI and DPAPI updates while retaining the matching Picky 7.0.1 dependencies.
 
